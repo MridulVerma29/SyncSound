@@ -1,0 +1,3 @@
+numpy
+sounddevice
+pycaw==20260927
